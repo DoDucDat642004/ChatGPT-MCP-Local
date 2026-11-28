@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration, credentials, and shared files
+.env
+.env.*
+!.env.example
+/MCP-Shared/
+/tasks.json
+*.pem
+*.key
+
+# OS metadata and local archives
+.DS_Store
+Thumbs.db
+__MACOSX/
+*.zip
