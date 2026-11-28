@@ -199,3 +199,6 @@ For initial setup, open **Plugins → + → Add custom MCP server**, choose **Co
 4. **Test Spotlight on macOS.** “Use `find_local_files` to search for `DocAgent` by name.” Spotlight returns matching paths. File operations are limited to the shared roots.
 
 **To switch folders**, press **Ctrl+C** and repeat **Step 3**. If you open a new terminal window, return to the directory containing `server.py` and repeat **Steps 2 and 3**.
+
+
+**Video test :** https://www.youtube.com/watch?v=dw45TcG9fH8
